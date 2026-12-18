@@ -1,0 +1,14 @@
+toolchain/
+**/.venv/
+**/venv/
+**/build/
+**/.gradle/
+**/__pycache__/
+*.pyc
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+share/tv-home-bundle.zip
+.git_nested_bak/
